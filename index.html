@@ -469,7 +469,7 @@
         <div class="feature-card">
           <div class="feature-icon">✨</div>
           <h3 class="feature-title">Neon Glass Aesthetic</h3>
-          <p class="feature-text">High-contrast dark mode with neon accents, animated Bézier flow arrows, subtle glassmorphism, plus three more skins: Soft and Pink light themes and the dark, earthy Moss.</p>
+          <p class="feature-text">High-contrast dark mode with neon accents, animated Bézier flow arrows, subtle glassmorphism, plus four more skins: Soft and Pink light themes, the dark, earthy Moss, and Organic Paper with its paper cards.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">🧠</div>
@@ -503,7 +503,7 @@
   <section class="section" id="views" style="background: rgba(0, 0, 0, 0.25);">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">// EIGHT CONNECTED WORKSPACES · FOUR SKINS</span>
+        <span class="section-tag">// EIGHT CONNECTED WORKSPACES · FIVE SKINS</span>
         <h2 class="section-title">Everything you need in a single window</h2>
         <p class="section-subtitle">Click a workspace to explore it, then pick a skin to see it in another look. Every skin works in every view.</p>
       </div>
@@ -524,6 +524,7 @@
         <button type="button" class="skin-chip" data-skin="soft" aria-pressed="false" title="Soft: cream and soft beige" style="--sb: #f4ecdd; --sa: #4f8f8c;"><span class="skin-dot" aria-hidden="true"></span>Soft</button>
         <button type="button" class="skin-chip" data-skin="pink" aria-pressed="false" title="Pink: blush and every shade of pink" style="--sb: #fdeef4; --sa: #e0428f;"><span class="skin-dot" aria-hidden="true"></span>Pink</button>
         <button type="button" class="skin-chip" data-skin="moss" aria-pressed="false" title="Moss: deep moss and lichen green" style="--sb: #0f130d; --sa: #9cc46e;"><span class="skin-dot" aria-hidden="true"></span>Moss</button>
+        <button type="button" class="skin-chip" data-skin="paper" aria-pressed="false" title="Organic Paper: warm yellow paper with a real grain" style="--sb: #f1e7c6; --sa: #b7862f;"><span class="skin-dot" aria-hidden="true"></span>Organic Paper</button>
       </div>
 
       <div class="showcase-display">
@@ -564,7 +565,7 @@
           <div class="panel-meta">
             <div>
               <h3 class="panel-title">Color-Coded Notebooks</h3>
-              <p class="panel-desc">Distraction-free Markdown writing organized in color-coded notebooks with live search and cross-linking. The notebook sidebar folds away when you want the whole width.</p>
+              <p class="panel-desc">Distraction-free Markdown writing organized in color-coded notebooks with live search and cross-linking. Paste or drop images right into a note, with a safe copy in your own folder. The notebook sidebar folds away when you want the whole width.</p>
             </div>
             <span class="pill-badge" style="margin: 0;">Markdown Powered</span>
           </div>
@@ -586,7 +587,7 @@
           <div class="panel-meta">
             <div>
               <h3 class="panel-title">Meeting Prep & People Notes</h3>
-              <p class="panel-desc">Prepare agendas, link relevant cards and tasks, set meetings to recur weekly, every 2 weeks or monthly, and keep track of colleagues' activity, time off, and relationships.</p>
+              <p class="panel-desc">Prepare agendas, link relevant cards and tasks, set meetings to recur weekly, every 2 weeks or monthly, and keep track of colleagues' activity, working days, time off, and relationships.</p>
             </div>
             <span class="pill-badge" style="margin: 0;">Relationship Map</span>
           </div>
@@ -677,7 +678,7 @@
 
   <script>
     // Skins: every view's screenshot follows the picked skin; the frame glows in its accent.
-    const SKIN_SHOTS = {"soft":{"map":"assets/shots/soft-map.webp","kanban":"assets/shots/soft-kanban.webp","gantt":"assets/shots/soft-gantt.webp","notes":"assets/shots/soft-notes.webp","todo":"assets/shots/soft-todo.webp","meet":"assets/shots/soft-meet.webp","pocket":"assets/shots/soft-pocket.webp"},"pink":{"map":"assets/shots/pink-map.webp","kanban":"assets/shots/pink-kanban.webp","gantt":"assets/shots/pink-gantt.webp","notes":"assets/shots/pink-notes.webp","todo":"assets/shots/pink-todo.webp","meet":"assets/shots/pink-meet.webp","pocket":"assets/shots/pink-pocket.webp"},"moss":{"map":"assets/shots/moss-map.webp","kanban":"assets/shots/moss-kanban.webp","gantt":"assets/shots/moss-gantt.webp","notes":"assets/shots/moss-notes.webp","todo":"assets/shots/moss-todo.webp","meet":"assets/shots/moss-meet.webp","pocket":"assets/shots/moss-pocket.webp"}};
+    const SKIN_SHOTS = {"soft":{"map":"assets/shots/soft-map.webp","kanban":"assets/shots/soft-kanban.webp","gantt":"assets/shots/soft-gantt.webp","notes":"assets/shots/soft-notes.webp","todo":"assets/shots/soft-todo.webp","meet":"assets/shots/soft-meet.webp","pocket":"assets/shots/soft-pocket.webp"},"pink":{"map":"assets/shots/pink-map.webp","kanban":"assets/shots/pink-kanban.webp","gantt":"assets/shots/pink-gantt.webp","notes":"assets/shots/pink-notes.webp","todo":"assets/shots/pink-todo.webp","meet":"assets/shots/pink-meet.webp","pocket":"assets/shots/pink-pocket.webp"},"moss":{"map":"assets/shots/moss-map.webp","kanban":"assets/shots/moss-kanban.webp","gantt":"assets/shots/moss-gantt.webp","notes":"assets/shots/moss-notes.webp","todo":"assets/shots/moss-todo.webp","meet":"assets/shots/moss-meet.webp","pocket":"assets/shots/moss-pocket.webp"},"paper":{"map":"assets/shots/paper-map.webp","kanban":"assets/shots/paper-kanban.webp","gantt":"assets/shots/paper-gantt.webp","notes":"assets/shots/paper-notes.webp","todo":"assets/shots/paper-todo.webp","meet":"assets/shots/paper-meet.webp","pocket":"assets/shots/paper-pocket.webp"}};
     const CLASSIC = {};
     document.querySelectorAll('.panel-img[data-view]').forEach(img => { CLASSIC[img.dataset.view] = img.src; });
     const display = document.querySelector('.showcase-display');
