@@ -280,6 +280,9 @@
       box-shadow: 0 0 18px rgba(34, 211, 238, 0.45);
     }
 
+    .new-tabs { align-items: center; margin-top: -18px; }
+    .new-pill { display: inline-block; vertical-align: middle; margin-left: 6px; padding: 2px 9px; border-radius: 999px; font-size: 0.7rem; font-weight: 700; color: #0c0c12; background: var(--cyan); }
+
     .skin-row { display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; margin: -14px 0 28px; }
     .skin-label { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); margin-right: 4px; }
     .skin-chip {
@@ -434,7 +437,7 @@
       </h1>
 
       <p class="hero-desc">
-        Mind maps and flow charts with glowing animated arrows, Kanban boards, Gantt charts, notebooks, to-dos, meeting prep, people notes, a Link Pocket for every web link and handy tools, plus your own AI assistant if you want it. Completely local, blisteringly fast, and beautifully dark.
+        Mind maps and flow charts with glowing animated arrows, Kanban boards, Gantt charts, notebooks, to-dos, meeting prep, people notes, a Link Pocket for every web link, an encrypted Password Stash and handy tools, plus your own AI assistant if you want it. Completely local, blisteringly fast, and beautifully dark.
       </p>
 
       <div class="perm-note">
@@ -472,7 +475,7 @@
         <div class="feature-card">
           <div class="feature-icon">🛡️</div>
           <h3 class="feature-title">Private by Design</h3>
-          <p class="feature-text">No accounts, no tracking cookies, and no servers. The developer never sees or stores anything you create. The Password Stash keeps your passwords encrypted (AES-256) behind a master phrase only you know.</p>
+          <p class="feature-text">No accounts, no tracking cookies, and no servers. The developer never sees or stores anything you create.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">⚡</div>
@@ -502,7 +505,22 @@
         <div class="feature-card">
           <div class="feature-icon">🧰</div>
           <h3 class="feature-title">Built-in Data Tools</h3>
-          <p class="feature-text">JSON Fixer repairs broken JSON and marks every fix. CSV Fixer cleans spreadsheet exports and warns about Excel pitfalls. Base64 / URL encodes, decodes and reads JWTs. QR Code turns a link or any text into a QR code to save as PNG or SVG. Data Masker hides private data before you share a text, Password Creator makes strong passwords, Text &amp; File Locker locks what you send with a passphrase, and Text Compare shows what changed. All on your device: nothing you paste is sent or saved.</p>
+          <p class="feature-text">JSON Fixer repairs broken JSON and marks every fix. CSV Fixer cleans spreadsheet exports and warns about Excel pitfalls. Base64 / URL encodes, decodes and reads JWTs. QR Code turns a link or any text into a QR code to save as PNG or SVG. All on your device: nothing you paste is sent or saved.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🗝️</div>
+          <h3 class="feature-title">Password Stash <span class="new-pill">New</span></h3>
+          <p class="feature-text">Keep your passwords next to your project, encrypted (AES-256) behind a master phrase only you know. Passwords and notes stay masked until you reveal them, and it locks when you leave or after 5 minutes without use. The phrase is never stored, so keep it somewhere safe. Your AI app can never reach it.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🕶️</div>
+          <h3 class="feature-title">Tools for Private Text <span class="new-pill">New</span></h3>
+          <p class="feature-text">Data Masker swaps emails, phones, cards and keys for labels before you share a text, then puts the real values back in the reply. Password Creator makes strong passwords. Text &amp; File Locker locks what you send with a passphrase. Text Compare shows what changed, word by word. Nothing you paste is sent or saved.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🧭</div>
+          <h3 class="feature-title">Everything Within Reach <span class="new-pill">New</span></h3>
+          <p class="feature-text">One main menu slides in from the left with every view, tool, collection and setting. Pick several map cards with Ctrl+click, no right button needed. Give each notebook an emoji, and fold away what you are not using, such as the notebook sidebar or a person's time off list.</p>
         </div>
         <div class="feature-card feature-wide">
           <div class="feature-icon">🤖</div>
@@ -516,9 +534,9 @@
   <section class="section" id="views" style="background: rgba(0, 0, 0, 0.25);">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">// EIGHT CONNECTED WORKSPACES · FIVE SKINS</span>
+        <span class="section-tag">// EIGHT CONNECTED WORKSPACES · PASSWORD STASH · EIGHT TOOLS · FIVE SKINS</span>
         <h2 class="section-title">Everything you need in a single window</h2>
-        <p class="section-subtitle">Click a workspace to explore it, then pick a skin to see it in another look. Every skin works in every view.</p>
+        <p class="section-subtitle">Click a workspace or a new feature to explore it, then pick a skin to see it in another look. Every skin works in every view.</p>
       </div>
 
       <div class="showcase-tabs">
@@ -529,6 +547,18 @@
         <button class="tab-btn" data-tab="tab-todo">✅ To-Do List</button>
         <button class="tab-btn" data-tab="tab-meet">👥 Meeting Prep & Persons</button>
         <button class="tab-btn" data-tab="tab-pocket">🔗 Link Pocket</button>
+      </div>
+
+      <div class="showcase-tabs new-tabs" role="group" aria-label="New features">
+        <span class="skin-label">New</span>
+        <button class="tab-btn" data-tab="tab-stash">🗝️ Password Stash</button>
+        <button class="tab-btn" data-tab="tab-menu">🧭 Main Menu</button>
+        <button class="tab-btn" data-tab="tab-calendar">📆 Calendar</button>
+        <button class="tab-btn" data-tab="tab-ai">🤖 Connect AI</button>
+        <button class="tab-btn" data-tab="tab-mask">🕶️ Data Masker</button>
+        <button class="tab-btn" data-tab="tab-pass">🎲 Password Creator</button>
+        <button class="tab-btn" data-tab="tab-lock">🔒 Text &amp; File Locker</button>
+        <button class="tab-btn" data-tab="tab-compare">🔍 Text Compare</button>
       </div>
 
       <div class="skin-row" role="group" aria-label="Skin">
@@ -613,9 +643,97 @@
               <h3 class="panel-title">Link Pocket</h3>
               <p class="panel-desc">Every web link of your project in one table: names, notes and tags, and the cards that use each link. Links you add to any card join on their own, and changing or deleting one here updates every card. Paste a batch of addresses at once, sort and filter, and export to CSV or browser bookmarks.</p>
             </div>
-            <span class="pill-badge" style="margin: 0;">New</span>
+            <span class="pill-badge" style="margin: 0;">Every Link in One Place</span>
           </div>
           <img class="panel-img" data-view="pocket" src="assets/shots/classic-pocket.webp" alt="Mind the Flow Link Pocket" width="1024" height="640">
+        </div>
+
+        <div class="tab-panel" id="tab-stash">
+          <div class="panel-meta">
+            <div>
+              <h3 class="panel-title">Password Stash</h3>
+              <p class="panel-desc">Passwords behind a master phrase, encrypted (AES-256) in your browser and in your project files. Reveal or copy one when you need it. It locks when you leave or after 5 minutes without use, the phrase is never stored, and Connect AI can never read it.</p>
+            </div>
+            <span class="pill-badge" style="margin: 0;">AES-256 Encrypted</span>
+          </div>
+          <img class="panel-img" data-view="stash" src="assets/shots/classic-stash.webp" alt="Mind the Flow Password Stash" width="1024" height="640" loading="lazy">
+        </div>
+
+        <div class="tab-panel" id="tab-menu">
+          <div class="panel-meta">
+            <div>
+              <h3 class="panel-title">Main Menu</h3>
+              <p class="panel-desc">Every view, tool, collection and setting in one drawer that slides in from the left when you open it, so nothing covers your work the rest of the time. Choose your theme at the bottom.</p>
+            </div>
+            <span class="pill-badge" style="margin: 0;">One Click Away</span>
+          </div>
+          <img class="panel-img" data-view="menu" src="assets/shots/classic-menu.webp" alt="Mind the Flow Main Menu" width="1024" height="640" loading="lazy">
+        </div>
+
+        <div class="tab-panel" id="tab-calendar">
+          <div class="panel-meta">
+            <div>
+              <h3 class="panel-title">Calendar</h3>
+              <p class="panel-desc">Everything with a date from every view on one calendar: cards, Gantt tasks, to-dos, meetings, time off and holidays. By month or by week, in a window or full screen, with weekends hidden if you like.</p>
+            </div>
+            <span class="pill-badge" style="margin: 0;">All Your Dates</span>
+          </div>
+          <img class="panel-img" data-view="calendar" src="assets/shots/classic-calendar.webp" alt="Mind the Flow Calendar" width="1024" height="640" loading="lazy">
+        </div>
+
+        <div class="tab-panel" id="tab-ai">
+          <div class="panel-meta">
+            <div>
+              <h3 class="panel-title">Connect AI</h3>
+              <p class="panel-desc">Pair your own AI app with a code and let it work with your maps, cards, notes, to-dos, meetings and people. The app and the helper on your computer prove who they are before anything is shared, and { } shows exactly what the AI gets for an item. Off until you turn it on.</p>
+            </div>
+            <span class="pill-badge" style="margin: 0;">Optional</span>
+          </div>
+          <img class="panel-img" data-view="ai" src="assets/shots/classic-ai.webp" alt="Mind the Flow Connect AI" width="1024" height="640" loading="lazy">
+        </div>
+
+        <div class="tab-panel" id="tab-mask">
+          <div class="panel-meta">
+            <div>
+              <h3 class="panel-title">Data Masker</h3>
+              <p class="panel-desc">Swap emails, phones, cards, IPs, passwords, keys and names for labels before you paste a text into an AI chat, then put the real values back in the reply. Always read the result before you share it.</p>
+            </div>
+            <span class="pill-badge" style="margin: 0;">On Your Device</span>
+          </div>
+          <img class="panel-img" data-view="mask" src="assets/shots/classic-mask.webp" alt="Mind the Flow Data Masker" width="1024" height="640" loading="lazy">
+        </div>
+
+        <div class="tab-panel" id="tab-pass">
+          <div class="panel-meta">
+            <div>
+              <h3 class="panel-title">Password Creator</h3>
+              <p class="panel-desc">Make strong passwords, random or easy to say, on your own device. Nothing is stored.</p>
+            </div>
+            <span class="pill-badge" style="margin: 0;">On Your Device</span>
+          </div>
+          <img class="panel-img" data-view="pass" src="assets/shots/classic-pass.webp" alt="Mind the Flow Password Creator" width="1024" height="640" loading="lazy">
+        </div>
+
+        <div class="tab-panel" id="tab-lock">
+          <div class="panel-meta">
+            <div>
+              <h3 class="panel-title">Text &amp; File Locker</h3>
+              <p class="panel-desc">Lock a text or a file with a passphrase (AES-256), send it any way you like, and share the phrase separately. The other person opens it with the same tool.</p>
+            </div>
+            <span class="pill-badge" style="margin: 0;">AES-256 Encrypted</span>
+          </div>
+          <img class="panel-img" data-view="lock" src="assets/shots/classic-lock.webp" alt="Mind the Flow Text &amp; File Locker" width="1024" height="640" loading="lazy">
+        </div>
+
+        <div class="tab-panel" id="tab-compare">
+          <div class="panel-meta">
+            <div>
+              <h3 class="panel-title">Text Compare</h3>
+              <p class="panel-desc">Paste two versions of a text and see what was added, removed or changed, word by word.</p>
+            </div>
+            <span class="pill-badge" style="margin: 0;">On Your Device</span>
+          </div>
+          <img class="panel-img" data-view="compare" src="assets/shots/classic-compare.webp" alt="Mind the Flow Text Compare" width="1024" height="640" loading="lazy">
         </div>
       </div>
     </div>
@@ -700,7 +818,7 @@
 
   <script>
     // Skins: every view's screenshot follows the picked skin; the frame glows in its accent.
-    const SKIN_SHOTS = {"soft":{"map":"assets/shots/soft-map.webp","kanban":"assets/shots/soft-kanban.webp","gantt":"assets/shots/soft-gantt.webp","notes":"assets/shots/soft-notes.webp","todo":"assets/shots/soft-todo.webp","meet":"assets/shots/soft-meet.webp","pocket":"assets/shots/soft-pocket.webp"},"pink":{"map":"assets/shots/pink-map.webp","kanban":"assets/shots/pink-kanban.webp","gantt":"assets/shots/pink-gantt.webp","notes":"assets/shots/pink-notes.webp","todo":"assets/shots/pink-todo.webp","meet":"assets/shots/pink-meet.webp","pocket":"assets/shots/pink-pocket.webp"},"moss":{"map":"assets/shots/moss-map.webp","kanban":"assets/shots/moss-kanban.webp","gantt":"assets/shots/moss-gantt.webp","notes":"assets/shots/moss-notes.webp","todo":"assets/shots/moss-todo.webp","meet":"assets/shots/moss-meet.webp","pocket":"assets/shots/moss-pocket.webp"},"paper":{"map":"assets/shots/paper-map.webp","kanban":"assets/shots/paper-kanban.webp","gantt":"assets/shots/paper-gantt.webp","notes":"assets/shots/paper-notes.webp","todo":"assets/shots/paper-todo.webp","meet":"assets/shots/paper-meet.webp","pocket":"assets/shots/paper-pocket.webp"}};
+    const SKIN_SHOTS = {"soft":{"map":"assets/shots/soft-map.webp","kanban":"assets/shots/soft-kanban.webp","gantt":"assets/shots/soft-gantt.webp","notes":"assets/shots/soft-notes.webp","todo":"assets/shots/soft-todo.webp","meet":"assets/shots/soft-meet.webp","pocket":"assets/shots/soft-pocket.webp","stash":"assets/shots/soft-stash.webp","menu":"assets/shots/soft-menu.webp","calendar":"assets/shots/soft-calendar.webp","ai":"assets/shots/soft-ai.webp","mask":"assets/shots/soft-mask.webp","pass":"assets/shots/soft-pass.webp","lock":"assets/shots/soft-lock.webp","compare":"assets/shots/soft-compare.webp"},"pink":{"map":"assets/shots/pink-map.webp","kanban":"assets/shots/pink-kanban.webp","gantt":"assets/shots/pink-gantt.webp","notes":"assets/shots/pink-notes.webp","todo":"assets/shots/pink-todo.webp","meet":"assets/shots/pink-meet.webp","pocket":"assets/shots/pink-pocket.webp","stash":"assets/shots/pink-stash.webp","menu":"assets/shots/pink-menu.webp","calendar":"assets/shots/pink-calendar.webp","ai":"assets/shots/pink-ai.webp","mask":"assets/shots/pink-mask.webp","pass":"assets/shots/pink-pass.webp","lock":"assets/shots/pink-lock.webp","compare":"assets/shots/pink-compare.webp"},"moss":{"map":"assets/shots/moss-map.webp","kanban":"assets/shots/moss-kanban.webp","gantt":"assets/shots/moss-gantt.webp","notes":"assets/shots/moss-notes.webp","todo":"assets/shots/moss-todo.webp","meet":"assets/shots/moss-meet.webp","pocket":"assets/shots/moss-pocket.webp","stash":"assets/shots/moss-stash.webp","menu":"assets/shots/moss-menu.webp","calendar":"assets/shots/moss-calendar.webp","ai":"assets/shots/moss-ai.webp","mask":"assets/shots/moss-mask.webp","pass":"assets/shots/moss-pass.webp","lock":"assets/shots/moss-lock.webp","compare":"assets/shots/moss-compare.webp"},"paper":{"map":"assets/shots/paper-map.webp","kanban":"assets/shots/paper-kanban.webp","gantt":"assets/shots/paper-gantt.webp","notes":"assets/shots/paper-notes.webp","todo":"assets/shots/paper-todo.webp","meet":"assets/shots/paper-meet.webp","pocket":"assets/shots/paper-pocket.webp","stash":"assets/shots/paper-stash.webp","menu":"assets/shots/paper-menu.webp","calendar":"assets/shots/paper-calendar.webp","ai":"assets/shots/paper-ai.webp","mask":"assets/shots/paper-mask.webp","pass":"assets/shots/paper-pass.webp","lock":"assets/shots/paper-lock.webp","compare":"assets/shots/paper-compare.webp"}};
     const CLASSIC = {};
     document.querySelectorAll('.panel-img[data-view]').forEach(img => { CLASSIC[img.dataset.view] = img.src; });
     const display = document.querySelector('.showcase-display');
