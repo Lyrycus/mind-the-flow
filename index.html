@@ -143,6 +143,9 @@
     .btn-store svg { width: 24px; height: 24px; flex: none; }
     .btn-store.btn-sm { font-size: 0.92rem; padding: 9px 16px; border-radius: 10px; gap: 8px; }
     .btn-store.btn-sm svg { width: 17px; height: 17px; }
+    .perm-note { max-width: 560px; margin: 0 auto 26px; padding: 14px 20px; text-align: left; font-size: 0.92rem; line-height: 1.55; color: var(--text-muted); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 12px; background: rgba(255, 255, 255, 0.03); }
+    .perm-note ul { margin: 6px 0; padding-left: 20px; }
+    .perm-note strong, .perm-note b { color: var(--text); }
     .store-note { margin-top: 12px; font-size: 0.88rem; color: var(--text-muted); }
 
     .get-cta { text-align: center; padding: 64px 32px; border-radius: 24px; border: 1px solid rgba(167, 139, 250, 0.35);
@@ -434,6 +437,16 @@
         Mind maps and flow charts with glowing animated arrows, Kanban boards, Gantt charts, notebooks, to-dos, meeting prep, people notes, a Link Pocket for every web link and handy tools, plus your own AI assistant if you want it. Completely local, blisteringly fast, and beautifully dark.
       </p>
 
+      <div class="perm-note">
+          <strong>What it asks Chrome for</strong>
+          <ul>
+            <li><b>Notifications</b>: due-date reminders</li>
+            <li><b>Storage</b>: remembers the window's size and position</li>
+            <li><b>127.0.0.1 (your own computer)</b>: optional, asked only if you turn on Connect AI</li>
+          </ul>
+          It can't see the sites you visit.
+        </div>
+
       <div class="hero-buttons">
         <a href="https://chromewebstore.google.com/detail/mind-the-flow/gfciphihpoehgeaaegjojbafflagibbe" target="_blank" rel="noopener" class="btn btn-store"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>Add to Chrome, it's free</a>
         <a href="privacy/" class="btn btn-glass">Read Privacy Policy</a>
@@ -459,7 +472,7 @@
         <div class="feature-card">
           <div class="feature-icon">🛡️</div>
           <h3 class="feature-title">Private by Design</h3>
-          <p class="feature-text">No accounts, no tracking cookies, and no servers. The developer never sees or stores anything you create.</p>
+          <p class="feature-text">No accounts, no tracking cookies, and no servers. The developer never sees or stores anything you create. The Password Stash keeps your passwords encrypted (AES-256) behind a master phrase only you know.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">⚡</div>
@@ -489,12 +502,12 @@
         <div class="feature-card">
           <div class="feature-icon">🧰</div>
           <h3 class="feature-title">Built-in Data Tools</h3>
-          <p class="feature-text">JSON Fixer repairs broken JSON and marks every fix. CSV Fixer cleans spreadsheet exports and warns about Excel pitfalls. Base64 / URL encodes, decodes and reads JWTs. QR Code turns a link or any text into a QR code to save as PNG or SVG. All on your device: nothing you paste is sent or saved.</p>
+          <p class="feature-text">JSON Fixer repairs broken JSON and marks every fix. CSV Fixer cleans spreadsheet exports and warns about Excel pitfalls. Base64 / URL encodes, decodes and reads JWTs. QR Code turns a link or any text into a QR code to save as PNG or SVG. Data Masker hides private data before you share a text, Password Creator makes strong passwords, Text &amp; File Locker locks what you send with a passphrase, and Text Compare shows what changed. All on your device: nothing you paste is sent or saved.</p>
         </div>
         <div class="feature-card feature-wide">
           <div class="feature-icon">🤖</div>
           <h3 class="feature-title">Connect Your AI (optional)</h3>
-          <p class="feature-text">Let your own AI app (Claude Desktop, Claude Code or another MCP app) read, search, add and change your maps, cards, notes, to-dos, meetings and people. It talks only to a small helper on your own computer and stays off until you turn it on. Mark any item “AI hidden” to keep it away from the AI; every change can be undone and deleting always asks you first. Your AI app handles what it reads under its own privacy terms.</p>
+          <p class="feature-text">Let your own AI app (Claude Desktop, Claude Code or another MCP app) read, search, add and change your maps, cards, notes, to-dos, meetings and people. It talks only to a small helper on your own computer and stays off until you turn it on. Mark any item “AI hidden” to keep it away from the AI, or click { } to see exactly what the AI gets; every change can be undone and deleting always asks you first. Your AI app handles what it reads under its own privacy terms.</p>
         </div>
       </div>
     </div>
@@ -521,8 +534,8 @@
       <div class="skin-row" role="group" aria-label="Skin">
         <span class="skin-label">Skin</span>
         <button type="button" class="skin-chip active" data-skin="classic" aria-pressed="true" title="Classic: black glass and neon" style="--sb: #050507; --sa: #22d3ee;"><span class="skin-dot" aria-hidden="true"></span>Classic</button>
-        <button type="button" class="skin-chip" data-skin="soft" aria-pressed="false" title="Soft: cream and soft beige" style="--sb: #f4ecdd; --sa: #4f8f8c;"><span class="skin-dot" aria-hidden="true"></span>Soft</button>
-        <button type="button" class="skin-chip" data-skin="pink" aria-pressed="false" title="Pink: blush and every shade of pink" style="--sb: #fdeef4; --sa: #e0428f;"><span class="skin-dot" aria-hidden="true"></span>Pink</button>
+        <button type="button" class="skin-chip" data-skin="soft" aria-pressed="false" title="Soft: cream and soft beige" style="--sb: #dfd2ba; --sa: #4f8f8c;"><span class="skin-dot" aria-hidden="true"></span>Soft</button>
+        <button type="button" class="skin-chip" data-skin="pink" aria-pressed="false" title="Pink: blush and every shade of pink" style="--sb: #eed2dd; --sa: #e0428f;"><span class="skin-dot" aria-hidden="true"></span>Pink</button>
         <button type="button" class="skin-chip" data-skin="moss" aria-pressed="false" title="Moss: deep moss and lichen green" style="--sb: #0f130d; --sa: #9cc46e;"><span class="skin-dot" aria-hidden="true"></span>Moss</button>
         <button type="button" class="skin-chip" data-skin="paper" aria-pressed="false" title="Organic Paper: warm yellow paper with a real grain" style="--sb: #f1e7c6; --sa: #b7862f;"><span class="skin-dot" aria-hidden="true"></span>Organic Paper</button>
       </div>
@@ -532,7 +545,7 @@
           <div class="panel-meta">
             <div>
               <h3 class="panel-title">Mind Maps & Flow Charts</h3>
-              <p class="panel-desc">Drag-and-drop cards, glowing animated connections, customizable shapes, banner ribbons, and snap-to-grid.</p>
+              <p class="panel-desc">Drag-and-drop cards, glowing animated connections, customizable shapes, banner ribbons, and snap-to-grid. Select several cards with Ctrl+click or Ctrl+drag and move them together.</p>
             </div>
             <span class="pill-badge" style="margin: 0;">Infinite Canvas</span>
           </div>
@@ -565,7 +578,7 @@
           <div class="panel-meta">
             <div>
               <h3 class="panel-title">Color-Coded Notebooks</h3>
-              <p class="panel-desc">Distraction-free Markdown writing organized in color-coded notebooks with live search and cross-linking. Paste or drop images right into a note, with a safe copy in your own folder. The notebook sidebar folds away when you want the whole width.</p>
+              <p class="panel-desc">Distraction-free Markdown writing organized in color-coded notebooks, each with its own emoji, with live search and cross-linking. Paste or drop images right into a note, with a safe copy in your own folder. The notebook sidebar folds away when you want the whole width.</p>
             </div>
             <span class="pill-badge" style="margin: 0;">Markdown Powered</span>
           </div>
@@ -630,6 +643,15 @@
       <div class="get-cta">
         <h2>Ready to get into the flow?</h2>
         <p>Install Mind the Flow from the Chrome Web Store. Free, no account, and everything stays on your device.</p>
+        <div class="perm-note">
+          <strong>What it asks Chrome for</strong>
+          <ul>
+            <li><b>Notifications</b>: due-date reminders</li>
+            <li><b>Storage</b>: remembers the window's size and position</li>
+            <li><b>127.0.0.1 (your own computer)</b>: optional, asked only if you turn on Connect AI</li>
+          </ul>
+          It can't see the sites you visit.
+        </div>
         <a href="https://chromewebstore.google.com/detail/mind-the-flow/gfciphihpoehgeaaegjojbafflagibbe" target="_blank" rel="noopener" class="btn btn-store"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>Add to Chrome, it's free</a>
         <div class="store-note">Opens the Chrome Web Store in a new tab</div>
       </div>
